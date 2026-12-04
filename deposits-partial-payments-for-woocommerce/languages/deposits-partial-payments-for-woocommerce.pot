@@ -1,15 +1,15 @@
-# Copyright (C) 2024 Acowebs
+# Copyright (C) 2026 Acowebs
 # This file is distributed under the same license as the Deposits & Partial Payments for WooCommerce plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Deposits & Partial Payments for WooCommerce 1.1.20\n"
+"Project-Id-Version: Deposits & Partial Payments for WooCommerce 1.2.15\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/deposits-partial-payments-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-05-03T05:10:08+00:00\n"
+"POT-Creation-Date: 2026-12-03T09:04:31+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.3.0\n"
 "X-Domain: deposits-partial-payments-for-woocommerce\n"
@@ -30,106 +30,191 @@ msgstr ""
 msgid "http://acowebs.com"
 msgstr ""
 
-#: includes/class-awcdp-backend.php:165
-msgid "Deposits For WooCommerce"
+#: includes/blocks/awcdp-blocks-checkout.php:233
+msgid "Deposit payment completed via blocks checkout."
 msgstr ""
 
-#: includes/class-awcdp-backend.php:165
-#: includes/class-awcdp-backend.php:308
-#: includes/class-awcdp-backend.php:318
-msgid "Deposits"
+#: includes/blocks/awcdp-blocks-checkout.php:283
+#: includes/blocks/awcdp-blocks-checkout.php:723
+msgid "Deposit payment awaiting payment confirmation (offline payment)."
 msgstr ""
 
-#: includes/class-awcdp-backend.php:184
-msgid "Settings"
+#: includes/blocks/awcdp-blocks-checkout.php:290
+#: includes/blocks/awcdp-blocks-checkout.php:727
+msgid "Deposit payment completed."
 msgstr ""
 
-#: includes/class-awcdp-backend.php:186
-msgid "Upgrade to PRO"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:338
-msgid "Enable Deposit "
-msgstr ""
-
-#: includes/class-awcdp-backend.php:340
-msgid "Yes"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:341
-msgid "No"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:343
-msgid "Allow customers to pay a deposit for this product."
-msgstr ""
-
-#: includes/class-awcdp-backend.php:349
-msgid "Deposit type"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:351
-msgid "Select"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:352
-msgid "Fixed"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:353
-msgid "Percentage"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:359
-#: includes/class-awcdp-front-end.php:706
-#: includes/class-awcdp-front-end.php:753
-#: includes/class-awcdp-front-end.php:1572
-#: includes/class-awcdp-front-end.php:2305
-msgid "Deposit Amount"
-msgstr ""
-
-#: includes/class-awcdp-backend.php:360
-msgid "The amount of deposit needed. Do not include currency or percent symbols."
-msgstr ""
-
-#: includes/class-awcdp-backend.php:379
-msgid "Deposit Disabled "
-msgstr ""
-
-#: includes/class-awcdp-backend.php:435
-#: includes/class-awcdp-front-end.php:1093
-#: includes/class-awcdp-front-end.php:1522
+#: includes/blocks/awcdp-blocks-checkout.php:504
+#: includes/class-awcdp-backend.php:438
+#: includes/class-awcdp-front-end.php:1133
+#: includes/class-awcdp-front-end.php:1565
+#: includes/class-awcdp-front-end.php:1897
+#: includes/compatibility/woo-stripe-payment.php:52
+#: includes/compatibility/woo-stripe-payment.php:97
 #: templates/order/awcdp-partial-payment-details.php:37
 msgid "Deposit"
 msgstr ""
 
-#: includes/class-awcdp-backend.php:440
-#: includes/class-awcdp-front-end.php:658
-#: includes/class-awcdp-front-end.php:715
-#: includes/class-awcdp-front-end.php:1143
-#: includes/class-awcdp-front-end.php:1571
-#: includes/class-awcdp-front-end.php:2304
+#: includes/blocks/awcdp-blocks-checkout.php:588
+#: includes/class-awcdp-front-end.php:1803
+#: includes/class-awcdp-front-end.php:1920
+msgid "Partial Payment for order %s"
+msgstr ""
+
+#: includes/blocks/awcdp-blocks-checkout.php:663
+msgid "Coupon discount"
+msgstr ""
+
+#: includes/blocks/awcdp-blocks-integration.php:105
+#: includes/blocks/awcdp-blocks-integration.php:130
+#: includes/class-awcdp-front-end.php:357
+msgid "Pay Deposit"
+msgstr ""
+
+#: includes/blocks/awcdp-blocks-integration.php:106
+#: includes/blocks/awcdp-blocks-integration.php:133
+msgid "Pay Full Amount"
+msgstr ""
+
+#: includes/blocks/awcdp-blocks-integration.php:107
+#: includes/blocks/awcdp-blocks-integration.php:136
+msgid "Pay a deposit of"
+msgstr ""
+
+#: includes/blocks/awcdp-blocks-integration.php:108
+#: includes/blocks/awcdp-blocks-integration.php:139
+#: includes/class-awcdp-front-end.php:697
+#: includes/class-awcdp-front-end.php:1182
+#: includes/class-awcdp-front-end.php:1613
+#: includes/class-awcdp-front-end.php:2468
+msgid "Due Today"
+msgstr ""
+
+#: includes/blocks/awcdp-blocks-integration.php:109
+#: includes/blocks/awcdp-blocks-integration.php:142
+#: templates/order/awcdp-partial-payment-details.php:35
+msgid "Future Payments"
+msgstr ""
+
+#: includes/blocks/awcdp-extend-store-endpoint.php:472
+msgid "Deposit information"
+msgstr ""
+
+#: includes/blocks/main.php:74
+msgid "Deposits & Partial Payments Blocks"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:162
+msgid "Deposits For WooCommerce"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:162
+#: includes/class-awcdp-backend.php:311
+#: includes/class-awcdp-backend.php:321
+#: assets/js/backend.js:1
+msgid "Deposits"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:181
+msgid "Settings"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:183
+msgid "Upgrade to PRO"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:341
+msgid "Enable Deposit "
+msgstr ""
+
+#: includes/class-awcdp-backend.php:343
+msgid "Yes"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:344
+msgid "No"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:346
+msgid "Allow customers to pay a deposit for this product."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:352
+#: assets/js/backend.js:1
+msgid "Deposit type"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:354
+msgid "Select"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:355
+msgid "Fixed"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:356
+#: assets/js/backend.js:1
+msgid "Percentage"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:362
+#: includes/class-awcdp-front-end.php:746
+#: includes/class-awcdp-front-end.php:793
+#: includes/class-awcdp-front-end.php:1615
+#: includes/class-awcdp-front-end.php:2470
+msgid "Deposit Amount"
+msgstr ""
+
+#: includes/class-awcdp-backend.php:363
+msgid "The amount of deposit needed. Do not include currency or percent symbols."
+msgstr ""
+
+#: includes/class-awcdp-backend.php:382
+msgid "Deposit Disabled "
+msgstr ""
+
+#: includes/class-awcdp-backend.php:443
+#: includes/class-awcdp-front-end.php:698
+#: includes/class-awcdp-front-end.php:755
+#: includes/class-awcdp-front-end.php:1183
+#: includes/class-awcdp-front-end.php:1614
+#: includes/class-awcdp-front-end.php:2469
 msgid "Future payments"
 msgstr ""
 
-#: includes/class-awcdp-backend.php:482
+#: includes/class-awcdp-backend.php:485
 msgid "Partial Payments"
 msgstr ""
 
-#: includes/class-awcdp-backend.php:493
+#: includes/class-awcdp-backend.php:496
 #: templates/emails/email-partial-payments-details.php:9
 #: templates/order/awcdp-partial-payment-details.php:17
 msgid "Partial payment details"
 msgstr ""
 
-#: includes/class-awcdp-backend.php:552
+#: includes/class-awcdp-backend.php:555
 msgid "This is a partial payment for order %s"
 msgstr ""
 
-#: includes/class-awcdp-backend.php:553
+#: includes/class-awcdp-backend.php:556
 #: templates/admin/order-partial-payments.php:56
 msgid "View"
 msgstr ""
+
+#: includes/class-awcdp-compatibility.php:103
+#: includes/compatibility/woocommerce-appointments.php:46
+#: includes/compatibility/woocommerce-bookings.php:40
+msgctxt "deposits-partial-payments-for-woocommerce"
+msgid "Partially Paid"
+msgstr ""
+
+#: includes/class-awcdp-compatibility.php:108
+#: includes/compatibility/woocommerce-appointments.php:51
+#: includes/compatibility/woocommerce-bookings.php:45
+msgid "Partially Paid <span class=\"count\">(%s)</span>"
+msgid_plural "Partially Paid <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
 
 #: includes/class-awcdp-deposits.php:51
 #: includes/class-awcdp-deposits.php:56
@@ -168,51 +253,68 @@ msgid_plural "Partially paid <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-awcdp-front-end.php:330
-#: includes/class-awcdp-front-end.php:340
+#: includes/class-awcdp-feedback.php:65
+#: assets/js/backend.js:1
+msgid "Deposits & Partial Payments"
+msgstr ""
+
+#: includes/class-awcdp-feedback.php:117
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-awcdp-feedback.php:118
+msgid "Subscribing…"
+msgstr ""
+
+#: includes/class-awcdp-feedback.php:119
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-awcdp-feedback.php:205
+#: includes/class-awcdp-feedback.php:253
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-awcdp-feedback.php:246
+msgid "We could not subscribe you right now. Please try again."
+msgstr ""
+
+#: includes/class-awcdp-feedback.php:251
+msgid "Please check the phone number, or leave it empty."
+msgstr ""
+
+#: includes/class-awcdp-front-end.php:334
+#: includes/class-awcdp-front-end.php:344
 msgid "per item"
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:353
-msgid "Pay Deposit"
-msgstr ""
-
-#: includes/class-awcdp-front-end.php:354
+#: includes/class-awcdp-front-end.php:358
 msgid "Pay full amount"
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:355
+#: includes/class-awcdp-front-end.php:359
 msgid "Pay a deposit of "
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:657
-#: includes/class-awcdp-front-end.php:1142
-#: includes/class-awcdp-front-end.php:1570
-#: includes/class-awcdp-front-end.php:2303
-msgid "Due Today"
-msgstr ""
-
-#: includes/class-awcdp-front-end.php:755
+#: includes/class-awcdp-front-end.php:795
 msgid "payable in deposit"
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:981
+#: includes/class-awcdp-front-end.php:1021
 msgid "Future payment"
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:1333
+#: includes/class-awcdp-front-end.php:1376
+#: includes/compatibility/woocommerce-appointments.php:57
+#: includes/compatibility/woocommerce-bookings.php:51
 msgid "Partially Paid"
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:1424
+#: includes/class-awcdp-front-end.php:1467
 msgid "Main order&rsquo;s status is &ldquo;%s&rdquo;&mdash;it cannot be paid for."
 msgstr ""
 
-#: includes/class-awcdp-front-end.php:1760
-msgid "Partial Payment for order %s"
-msgstr ""
-
-#: includes/class-awcdp-front-end.php:1865
+#: includes/class-awcdp-front-end.php:2029
 msgid "Make balance payment :"
 msgstr ""
 
@@ -222,6 +324,34 @@ msgstr ""
 
 #: includes/class-awcdp-order.php:318
 msgid "Partial Payment amount:"
+msgstr ""
+
+#: includes/compatibility/klarna-payments.php:295
+msgid "Deposit Payment"
+msgstr ""
+
+#: includes/compatibility/woocommerce-gateway-stripe.php:400
+msgid "Stripe deposit payment received via Adaptive Pricing (Charge ID: %s)."
+msgstr ""
+
+#: includes/compatibility/woocommerce-gateway-stripe.php:401
+msgid "Stripe deposit payment received via Adaptive Pricing."
+msgstr ""
+
+#: includes/compatibility/woocommerce-gateway-stripe.php:416
+msgid "Local currency deposit via Adaptive Pricing. Amount paid was: %1$s %2$s"
+msgstr ""
+
+#: includes/compatibility/woocommerce-gateway-stripe.php:438
+msgid "Deposit sub-order completed. Parent order status updated by AWCDP Stripe compatibility."
+msgstr ""
+
+#: includes/compatibility/woocommerce-gateway-stripe.php:500
+msgid "Stripe deposit payment confirmed via Adaptive Pricing (synced on thank-you page before webhook arrived)."
+msgstr ""
+
+#: includes/compatibility/woocommerce-gateway-stripe.php:516
+msgid "Parent order status updated on thank-you page after deposit confirmation."
 msgstr ""
 
 #: includes/emails/class-awcdp-email-deposit-paid.php:17
@@ -236,80 +366,263 @@ msgstr ""
 msgid "Payment Link"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:119
+#: includes/emails/class-awcdp-email-deposit-paid.php:144
 msgid "Thank you for your order"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:123
+#: includes/emails/class-awcdp-email-deposit-paid.php:148
 msgid "Your {site_title} order receipt from {order_date}"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:127
+#: includes/emails/class-awcdp-email-deposit-paid.php:152
 msgid "To pay the remaining amount, please visit following link {awcdp_payment_link}"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:131
+#: includes/emails/class-awcdp-email-deposit-paid.php:156
 msgid "Your deposit has been received and your order is now being processed."
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:158
+#: includes/emails/class-awcdp-email-deposit-paid.php:183
 msgid "Placeholders available : %s"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:162
+#: includes/emails/class-awcdp-email-deposit-paid.php:187
 msgid "Enable/disable"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:164
+#: includes/emails/class-awcdp-email-deposit-paid.php:189
 msgid "Enable this email notification"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:168
+#: includes/emails/class-awcdp-email-deposit-paid.php:193
 msgid "Subject"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:175
+#: includes/emails/class-awcdp-email-deposit-paid.php:200
 msgid "Email heading"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:177
+#: includes/emails/class-awcdp-email-deposit-paid.php:202
 msgid "Main heading contained within the email. <code>%s</code>."
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:182
+#: includes/emails/class-awcdp-email-deposit-paid.php:207
 msgid "Email text"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:189
+#: includes/emails/class-awcdp-email-deposit-paid.php:214
 msgid "Payment text"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:191
+#: includes/emails/class-awcdp-email-deposit-paid.php:216
 msgid "Text that appear with payment link"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:197
+#: includes/emails/class-awcdp-email-deposit-paid.php:222
 msgid "Additional content"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:199
+#: includes/emails/class-awcdp-email-deposit-paid.php:224
 msgid "Text to appear below the main email content."
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:205
+#: includes/emails/class-awcdp-email-deposit-paid.php:230
 msgid "Email type"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:210
+#: includes/emails/class-awcdp-email-deposit-paid.php:235
 msgid "Plain text"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:211
+#: includes/emails/class-awcdp-email-deposit-paid.php:236
 msgid "HTML"
 msgstr ""
 
-#: includes/emails/class-awcdp-email-deposit-paid.php:212
+#: includes/emails/class-awcdp-email-deposit-paid.php:237
 msgid "Multipart"
+msgstr ""
+
+#: includes/views/admin-root.php:2
+msgid "Loading settings…"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:16
+msgid "I couldn't get it to work"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:17
+msgid "What went wrong? Any error message helps."
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:21
+msgid "I found a better plugin"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:22
+msgid "Which plugin did you switch to? What does it do better?"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:26
+msgid "It's missing a feature I need"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:27
+msgid "Which feature were you looking for?"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:31
+msgid "It broke my site or conflicts with another plugin"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:32
+msgid "What broke, or which plugin does it conflict with?"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:36
+msgid "I only needed it for a short time"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:37
+msgid "Thanks! Anything we could improve?"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:41
+msgid "Upgrading to PRO version"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:46
+msgid "Other"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:47
+msgid "Please tell us a little more."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/views/feedback-deactivation-modal.php:62
+msgid "Quick question before you deactivate %s"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:65
+msgid "If you have a moment, tell us why. The Acowebs team reads every answer and uses it to improve the plugin."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/views/feedback-deactivation-modal.php:74
+msgid "Why are you deactivating %s?"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:85
+msgid "Tell us more (optional)"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:95
+msgid "Acowebs can contact me about this feedback & offers"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:98
+msgid "Name"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:102
+#: includes/views/feedback-newsletter-notice.php:54
+msgid "Email"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:110
+msgid "We only send this if you click Send: your answer, your site address, name and language, the plugin version and your WordPress, WooCommerce and PHP versions. Your name and email are included only while the box above is ticked."
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:110
+#: includes/views/feedback-newsletter-notice.php:71
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:110
+#: includes/views/feedback-newsletter-notice.php:71
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:115
+msgid "Send & deactivate"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:116
+msgid "Skip & deactivate"
+msgstr ""
+
+#: includes/views/feedback-deactivation-modal.php:117
+msgid "Cancel"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:15
+msgid "Dismiss"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:25
+msgid "Acowebs · WooCommerce plugins"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:26
+msgid "Get new Acowebs plugins and features first"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/views/feedback-newsletter-notice.php:30
+msgid "Thanks for using %s! Join our newsletter to hear about new plugins, feature updates and subscriber-only offers."
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:33
+msgid "What you get"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:34
+msgid "New plugin launches"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:35
+msgid "Feature updates"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:36
+msgid "WooCommerce tips"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:37
+msgid "Subscriber-only offers"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:45
+msgid "First name"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:45
+#: includes/views/feedback-newsletter-notice.php:49
+msgid "(optional)"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:49
+msgid "Phone"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:64
+msgid "Subscribe"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:65
+msgid "Not now"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:71
+msgid "About two emails a month from Acowebs: new plugins, updates and offers. We never sell or share your email, and you can unsubscribe anytime."
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:82
+msgid "You're in!"
+msgstr ""
+
+#: includes/views/feedback-newsletter-notice.php:83
+msgid "Watch your inbox for new plugins, updates and offers from Acowebs."
 msgstr ""
 
 #: templates/admin/order-partial-payments.php:11
@@ -347,6 +660,270 @@ msgstr ""
 msgid "Order date: %s"
 msgstr ""
 
-#: templates/order/awcdp-partial-payment-details.php:35
-msgid "Future Payments"
+#: assets/js/backend.js:1
+msgid "Turn deposits on for your store and choose who can use them."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Enable deposits"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Show the deposit option on product pages."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Require login"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Only logged-in customers can pay a deposit."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposit amount"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "The default for every product. You can change it on each product."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Charge a percentage of the price or a fixed amount."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Fixed amount"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Percentage of the product price paid upfront."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Fixed amount paid upfront for each product."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Default selection"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "The option already selected on the product page."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Pay deposit"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Pay in full"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Orders & payments"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "How deposit orders are handled after checkout."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Order status when fully paid"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Given to the order once the balance is paid."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Processing"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Completed"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Hide payment gateways"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "These gateways are not offered when a customer pays a deposit."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Add a gateway…"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "All gateways added"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Remove %s"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Product page"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Text customers see when choosing how to pay. The preview updates as you type."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposit option"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Full payment option"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposit description"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Followed by the deposit amount, for example “%s”."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Cart, checkout & orders"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Labels for the amounts in totals, emails and the order page."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Amount due now"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Remaining balance"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Live preview"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Sample product priced at %s"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "At checkout"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposits are off. Customers pay the full price."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Auto-charge balances via Stripe & PayPal"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Installment payment plans"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposits analytics dashboard"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposits on the whole cart at checkout"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Payment reminders & due dates"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Let customers choose their deposit"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Category & user role rules"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Force deposit on selected products"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Tax, shipping & fee split control"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Deposit & balance email notifications"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Works with Bookings, Bundles & more"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "And many more..."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Get paid faster with Pro"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Upgrade to pro"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "All changes saved"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Settings saved"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "You have unsaved changes"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Saving…"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Could not save. Please try again."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Free · version %s"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Plugin links"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Help and support"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Settings sections"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "General"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Labels & Text"
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Reset all settings to their defaults? Nothing changes until you save."
+msgstr ""
+
+#: assets/js/backend.js:1
+msgid "Reset defaults"
 msgstr ""

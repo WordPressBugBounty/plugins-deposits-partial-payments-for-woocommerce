@@ -40,6 +40,7 @@
 
 		var form = overlay.querySelector('.acofb-modal-form');
 		var consent = overlay.querySelector('.acofb-check');
+		var contact = overlay.querySelector('.acofb-contact');
 		var contactInputs = overlay.querySelectorAll('.acofb-contact-fields input');
 		var sendBtn = overlay.querySelector('[data-acofb-action="send"]');
 		var linkSelector =
@@ -53,6 +54,19 @@
 			Array.prototype.forEach.call(contactInputs, function (input) {
 				input.disabled = !consent.checked;
 			});
+			if (consent.checked) {
+				contact.classList.remove('acofb-contact--nudge');
+			}
+		}
+
+		function nudgeContact() {
+			// Highlight the contact option while it is unticked; replay on every new reason.
+			if (consent.checked) {
+				return;
+			}
+			contact.classList.remove('acofb-contact--nudge');
+			void contact.offsetWidth;
+			contact.classList.add('acofb-contact--nudge');
 		}
 
 		function open(link) {
@@ -71,6 +85,7 @@
 			}
 			overlay.hidden = true;
 			form.reset();
+			contact.classList.remove('acofb-contact--nudge');
 			syncContact();
 			if (opener) {
 				opener.focus();
@@ -165,6 +180,12 @@
 		});
 
 		consent.addEventListener('change', syncContact);
+
+		form.addEventListener('change', function (event) {
+			if ('reason' === event.target.name) {
+				nudgeContact();
+			}
+		});
 
 		overlay.addEventListener('keydown', function (event) {
 			if ('Escape' === event.key) {

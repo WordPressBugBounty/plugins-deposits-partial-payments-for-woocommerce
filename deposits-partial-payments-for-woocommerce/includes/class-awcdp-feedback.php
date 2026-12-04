@@ -102,7 +102,7 @@ class AWCDP_Feedback {
 		$assets_url = trailingslashit( plugins_url( '/assets/', $this->file ) );
 
 		// Shared handle: when several Acowebs plugins are active the kit is loaded once.
-		wp_enqueue_style( 'acowebs-feedback-ui', $assets_url . 'css/acowebs-feedback-ui.css', array(), '1.0.0' );
+		wp_enqueue_style( 'acowebs-feedback-ui', $assets_url . 'css/acowebs-feedback-ui.css', array(), '1.0.1' );
 
 		wp_enqueue_script( 'awcdp-feedback', $assets_url . 'js/awcdp-feedback.js', array(), $this->version, true );
 		wp_localize_script(

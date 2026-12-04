@@ -80,8 +80,32 @@ if ( ! class_exists( 'AWCDP_Email_Deposit_Paid' ) ) {
 
 
 
+		/**
+		 * Translate one of this email's own settings into the order language with WPML.
+		 * WooCommerce Multilingual only translates the subject and the heading, so
+		 * email_text and payment_text are translated here. Without WPML, or when the
+		 * order has no language, the text is returned unchanged.
+		 */
+		function translate_option_text( $text, $key ){
+			if ( empty( $text ) || ! is_a( $this->object, 'WC_Order' ) ) {
+				return $text;
+			}
+			$lang = $this->object->get_meta( 'wpml_language', true );
+			if ( ! $lang ) {
+				return $text;
+			}
+			return apply_filters(
+				'wpml_translate_single_string',
+				$text,
+				'admin_texts_woocommerce_' . $this->id . '_settings',
+				'[woocommerce_' . $this->id . '_settings]' . $key,
+				$lang
+			);
+		}
+
 		function get_email_text(){
 			$text = $this->get_option('email_text', $this->get_default_email_text());
+			$text = $this->translate_option_text($text, 'email_text');
 			return $this->format_string($text);
 		}
 
@@ -91,6 +115,7 @@ if ( ! class_exists( 'AWCDP_Email_Deposit_Paid' ) ) {
 			} else {
 				$text = $this->get_option('payment_text');
 			}
+			$text = $this->translate_option_text($text, 'payment_text');
 			return $this->format_string($text);
 		}
 

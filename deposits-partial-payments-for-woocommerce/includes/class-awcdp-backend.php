@@ -244,7 +244,7 @@ class AWCDP_Backend
         $payment_gateways = WC()->payment_gateways->payment_gateways();
         $payment_gateway_options = array();
         foreach ( $payment_gateways as $gateway ) {
-          $payment_gateway_options[ $gateway->id ] = $gateway->get_title();
+          $payment_gateway_options[ $gateway->id ] = wp_strip_all_tags( html_entity_decode( $gateway->get_title(), ENT_QUOTES, 'UTF-8' ) );
         }
         $payment_gateway_options = array_map(function ($k, $v) {
             return array( 'id' => $k, 'name'  => $v );
@@ -254,7 +254,8 @@ class AWCDP_Backend
             if ( !wp_script_is( 'wp-i18n', 'registered' ) ) {
                 wp_register_script( 'wp-i18n', esc_url( $this->assets_url ) . 'js/i18n.min.js', array('jquery'), $this->_version, true );
             }
-            wp_enqueue_script( $this->_token . '-backend', esc_url( $this->assets_url ) . 'js/backend.js', array('wp-i18n'), $this->_version, true );
+            // React comes from WordPress core (wp-element), so it is not bundled in backend.js.
+            wp_enqueue_script( $this->_token . '-backend', esc_url( $this->assets_url ) . 'js/backend.js', array('react', 'react-dom', 'wp-i18n'), $this->_version, true );
             wp_localize_script( $this->_token . '-backend', 'awcdp_object', array(
                     'api_nonce' => wp_create_nonce('wp_rest'),
                     'root' => rest_url('awcdp/v1/'),
@@ -262,6 +263,15 @@ class AWCDP_Backend
                     'assets_url' => $this->assets_url,
                     'security' => wp_create_nonce('awcdp-deposits-partial-payments-refresh'),
                     'payment_gateways' => (array)$payment_gateway_options,
+                    // Settings are passed in with the page so it renders without waiting for an API request.
+                    'version' => $this->_version,
+                    'general_settings' => get_option('awcdp_general_settings', array()),
+                    'text_settings' => get_option('awcdp_text_settings', array()),
+                    'currency' => array(
+                        'symbol' => html_entity_decode( get_woocommerce_currency_symbol(), ENT_QUOTES, 'UTF-8' ),
+                        'position' => get_option( 'woocommerce_currency_pos', 'left' ),
+                        'decimals' => wc_get_price_decimals(),
+                    ),
                 )
             );
 

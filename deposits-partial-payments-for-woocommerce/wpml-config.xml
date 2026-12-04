@@ -1,5 +1,11 @@
 <wpml-config>
-	<admin-texts>	
+	<custom-fields>
+		<custom-field action="copy">_awcdp_deposit_enabled</custom-field>
+		<custom-field action="copy">_awcdp_deposit_type</custom-field>
+		<custom-field action="copy">_awcdp_deposits_deposit_amount</custom-field>
+		<custom-field action="copy">_awcdp_deposit_force_deposit</custom-field>
+	</custom-fields>
+	<admin-texts>
 		<key name="awcdp_text_settings">
 			<key name="pay_deposit_text" />
 			<key name="pay_full_text" />
@@ -7,6 +13,12 @@
 			<key name="to_pay_text" />
 			<key name="future_payment_text" />
 			<key name="deposit_amount_text" />
+		</key>
+		<key name="woocommerce_awcdp_deposit_paid_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="email_text" />
+			<key name="payment_text" />
 		</key>
 	</admin-texts>
 </wpml-config>

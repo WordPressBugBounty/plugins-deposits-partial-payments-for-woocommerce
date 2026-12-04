@@ -91,8 +91,8 @@ $awcdp_reasons = array(
         </fieldset>
 
         <div class="acofb-contact">
-          <input class="acofb-check" type="checkbox" name="consent" id="acofb-awcdp-contact" value="1" checked>
-          <label class="acofb-check-label" for="acofb-awcdp-contact" data-api-field="consent"><?php esc_html_e( 'Acowebs can contact me about this feedback', 'deposits-partial-payments-for-woocommerce' ); ?></label>
+          <input class="acofb-check" type="checkbox" name="consent" id="acofb-awcdp-contact" value="1">
+          <label class="acofb-check-label" for="acofb-awcdp-contact" data-api-field="consent"><?php esc_html_e( 'Acowebs can contact me about this feedback & offers', 'deposits-partial-payments-for-woocommerce' ); ?></label>
           <div class="acofb-contact-fields">
             <div class="acofb-field" data-api-field="name">
               <label class="acofb-label" for="acofb-awcdp-name"><?php esc_html_e( 'Name', 'deposits-partial-payments-for-woocommerce' ); ?></label>
