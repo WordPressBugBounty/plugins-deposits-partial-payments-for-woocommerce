@@ -1628,7 +1628,7 @@ class AWCDP_Front_End
             $is_email = did_action('woocommerce_email_order_details') > 0;
             $is_remaining = !!get_query_var($pay_slug) && $status === 'partially-paid';
 
-            if (!$is_checkout || $is_email) {
+            if ((!$is_checkout || $is_email) && !$this->awcdp_hide_deposit_rows($order)) {
                 $total_rows['deposit_amount'] = array(
                   'label' => esc_html($deposit_amount_text),
                   'value' => wc_price($deposit_amount, array('currency' => $order->get_currency()))
@@ -1662,6 +1662,32 @@ class AWCDP_Front_End
             }
         }
         return $total_rows;
+    }
+
+    /**
+     * Whether a deposit order still has a balance to pay: false once the balance
+     * is paid or when the stored balance is zero.
+     */
+    function awcdp_order_has_future_payment($order){
+        $second_payment = floatval($order->get_meta('_awcdp_deposits_second_payment', true));
+        $second_payment_paid = $order->get_meta('_awcdp_deposits_second_payment_paid', true);
+        return $second_payment_paid !== 'yes' && round($second_payment, wc_get_price_decimals()) > 0;
+    }
+
+    /**
+     * Whether to hide the "Deposit amount" and "Future payments" rows (order totals
+     * and PDF invoice line). They are shown by default. While a balance is still
+     * due they are always shown.
+     *
+     * To hide both rows once the order has no balance left to pay:
+     * add_filter( 'awcdp_show_future_payments_row', '__return_false' );
+     * The filter receives ($show, $order) and is only applied to orders with no balance due.
+     */
+    function awcdp_hide_deposit_rows($order){
+        if ($this->awcdp_order_has_future_payment($order)) {
+            return false;
+        }
+        return ! apply_filters('awcdp_show_future_payments_row', true, $order);
     }
 
     function awcdp_hidden_order_item_meta($hidden_meta){
@@ -2433,6 +2459,7 @@ class AWCDP_Front_End
     function awcdp_email_classes($emails){
 
       $emails['AWCDP_Email_Deposit_Paid'] = include('emails/class-awcdp-email-deposit-paid.php');
+      $emails['AWCDP_Email_Balance_Paid'] = include('emails/class-awcdp-email-balance-paid.php');
       return $emails;
 
     }
@@ -2475,6 +2502,9 @@ class AWCDP_Front_End
     					$deposit_amount = wc_price($deposit_amount, array('currency' => $order->get_currency()));
     					$future_amount = wc_price($second_payment, array('currency' => $order->get_currency()));
 
+    					if ( $this->awcdp_hide_deposit_rows($order) ) {
+    						return '';
+    					}
     					return '<br><span><small>('.esc_html($deposit_text).': '.$deposit_amount.'<br>'.esc_html($future_text).': '.$future_amount.')</small></span>';
 
     		}

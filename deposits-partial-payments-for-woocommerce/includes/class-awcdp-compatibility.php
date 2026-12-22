@@ -94,6 +94,10 @@ class AWCDP_Compatibility
             require_once realpath( plugin_dir_path( __FILE__ ) ) . DIRECTORY_SEPARATOR . 'compatibility/woocommerce-square.php';
         }
 
+        if ( class_exists( 'WC_Gateway_Revolut_CC' ) ) {
+            require_once realpath( plugin_dir_path( __FILE__ ) ) . DIRECTORY_SEPARATOR . 'compatibility/revolut-gateway.php';
+        }
+
 
 	}
 		

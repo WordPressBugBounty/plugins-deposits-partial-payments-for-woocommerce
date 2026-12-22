@@ -5,8 +5,8 @@ Contributors: acowebs, saneshacodez
 Donate link:
 Tags: WooCommerce, Deposit, Woocommerce deposits, Payment, installments
 Requires at least: 4.0
-Tested up to: 7.1
-Stable tag: 1.2.15
+Tested up to: 7.2
+Stable tag: 1.2.16
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,23 +57,74 @@ Here are the features of the Woocommerce partial payment plugin-free version:
 == PREMIUM FEATURES of Deposits & Partial Payments Plugin ==
 We all have made the deposits to buy an amazing product in the favorites and opted to pay the balance later while taking your time. This, when coming to the online payments and e-commerce stores, customers opt to purchase your products at the very moment because the Woocommerce part payments plugin or partial payment woocommerce has allowed paying to make deposits. The deposits for WooCommerce plugin can let your customers benefit from the down payment, which lets them grab the wished product without bearing the burden of making the entire payment in one go.
 
-Here are the features of the Woocommerce partial payment plugin-premium version:
+Here are the features of the WooCommerce partial payment plugin – premium version:
 
-👉 All features on Woocommerce Partial payments free version
-👉 Flexible  woocommerce Payment plans
-👉 Implement deposits on checkout
-👉 Send email reminders notification for balance payment
-👉 Send email notifications to client & admin based on the deposit creation/payments
-👉 Category based deposits
-👉 User roles based Deposits
-👉 Force deposit
-👉 User roles restriction
-👉 Fee, tax, shipping, and coupon handling with WooCommerce deposits
-👉 Stock management based on deposit.
-👉 Assign multiple payment plans for a single product
-👉 Payment schedules as per days, weeks, months, or year
-👉 Automatic future installment payment processing with popular payment gateway **Stripe**.
-👉 Deposit analytics dashboard insights.
+👉 All features of the free version
+
+= Deposit types and rules =
+👉 Fixed amount, percentage, payment plan or customer-entered deposit (with a minimum amount)
+👉 Deposit settings for each product variation, overriding the product settings
+👉 Category-based deposit rules
+👉 User role-based deposit rules
+👉 Exclude selected user roles from deposits
+👉 Force deposit globally, per product or per variation (remove the "pay in full" option)
+👉 Deposits on the whole cart at checkout (checkout mode)
+👉 Exclude selected products from the checkout-mode deposit (always charged in full)
+
+= Payment plans =
+👉 Unlimited reusable payment plans with an upfront deposit and any number of instalments
+👉 Percentage or fixed-amount plans
+👉 Instalments due after a set number of days, weeks, months or years, or on fixed dates
+👉 Assign multiple payment plans to one product and let customers choose
+👉 Plan expiry dates to hide seasonal or limited-time plans
+👉 Balance due date: a number of days after the order, or one fixed date for all orders
+👉 Edit the due date of any individual payment
+
+= Balance payments =
+👉 Let customers pay the balance in parts (with a minimum amount)
+👉 Customers pay each instalment from My Account or from the emailed payment link
+👉 Option to collect the balance offline only (online balance payment disabled)
+
+= Automatic balance collection =
+👉 Save the customer's payment method at checkout and charge the balance automatically
+👉 Stripe: WooCommerce Stripe Gateway, WooPayments, Payment Plugins Stripe and FunnelKit Stripe; cards, SEPA Direct Debit and ACH
+👉 PayPal: WooCommerce PayPal Payments, Payment Plugins PayPal and Easy Payment; PayPal, cards and Venmo
+👉 Square (card on file) and Mollie (credit card, PayPal, direct debit)
+👉 Charge on the due date, a set number of days before it, immediately, or manually from the order screen
+👉 Automatic retries for failed payments: fixed interval or custom schedule, then mark failed, put on hold, cancel or notify only
+👉 Pre-charge reminder email a set number of days before each charge
+👉 Card-expiry warning email before the next charge
+👉 Customer consent checkbox at checkout, recorded with each order
+👉 "Installments" page in My Account: view upcoming payments, pay early and change the saved card
+👉 Pause, resume or reschedule automatic charges per order; charge the next or all pending instalments now
+👉 Payment-link email as a fallback when an instalment can't be charged automatically
+👉 Collection report: upcoming charges, collected totals, recovery rate, items needing attention and a full attempt log
+👉 Customer emails for scheduled, successful, failed and authentication-required payments
+
+= Cost handling =
+👉 Choose how coupons, taxes, fees, shipping and shipping tax are collected: with the deposit, with the future payments, or split proportionally
+👉 Show deposit amounts with tax on the product page and in the cart
+👉 Itemised partial payment orders (copy of the order items) or a single-line payment structure
+
+= Order management =
+👉 Add, recalculate or remove a deposit on existing orders from the admin order screen
+👉 Unpaid instalments update automatically when the admin changes the order total
+👉 Stock reduction when the deposit is paid or when the order is fully paid
+👉 Let admins edit partially paid orders
+👉 Allow downloads on partially paid orders
+👉 "Deposit" column in the orders list
+👉 Option to turn off sub-order numbering (#123-1, #123-2)
+
+= Emails and reminders =
+👉 Customer emails: instalment received, payment reminder
+👉 Admin emails: order partially paid, order fully paid
+👉 Automatic reminders a set number of days after the deposit and before each instalment's due date
+👉 Send reminders manually from the order screen, in bulk from the orders list, or from the dashboard
+👉 Payment schedule table in emails
+
+= Analytics =
+👉 Deposits dashboard: key figures, revenue timeline, overdue and upcoming payments, top customers and top products
+
 And many more features in Deposits & Partial Payments for WooCommerce Plugin.
 
 ➡ <strong>[GET PREMIUM VERSION NOW!](https://acowebs.com/woocommerce-deposits-partial-payments/) </strong>
@@ -128,6 +179,11 @@ With the partial payment WooCommerce plugin free version, you can gather the dep
 Yes, with the Woocommerce Deposits & Partial Payments plugin, the deposits are refundable but it needs to be refunded manually from the order placed.
 
 == Changelog ==
+= 1.2.16 =
+* Support for WordPress 7.2
+* Support for WooCommerce 11.4
+* Bug fix
+* New customer email "Acowebs balance payment received", sent when the balance is paid and the order is fully paid
 = 1.2.15 =
 * WPML compatibility update
 * Redesigned settings page with a cleaner layout, inline help text and a live preview
